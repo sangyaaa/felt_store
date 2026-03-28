@@ -1,0 +1,7 @@
+# Database Config (Sensitive)
+includes/db.php
+
+# OS junk files
+.DS_Store
+Thumbs.db
+desktop.ini
